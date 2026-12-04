@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-04",
+  "summary": "Nvidia CEO Jensen Huang testified before the Senate on Thursday, December 3, at his first public Senate hearing. He acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. Senators pressed him on reports of chip smuggling and his affair with a woman accused of being a Chinese spy, and a warning that US export controls could strengthen Huawei was missing from his prepared remarks. The Republican chairman of the Senate Banking Committee warned him not to take part in a cover-up.\n\nSaudi Arabia said on Thursday that Houthi rebels targeted Riyadh with a missile. Falling debris struck an office tower in the city centre and injured four people. It is the first reported strike to hit central Riyadh in the years-long war.\n\nThe World Meteorological Organization said the supersized El Niño will persist into 2027, prolonging the risk of extreme weather. The phenomenon could push an additional 49 million people into acute food insecurity by the end of 2027, and the agency said early action would be critical. It also expects more floods and extreme heat.",
+  "headlines": [
+    {
+      "title": "Nvidia's Jensen Huang admits AI chips were smuggled to China",
+      "summary": "Nvidia CEO Jensen Huang testified before the Senate on Thursday and acknowledged that advanced AI chips were smuggled to China. Senators questioned his affair with a woman accused of being a Chinese spy; a warning about Huawei was missing from his prepared remarks.",
+      "link": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress",
+      "source": "France 24",
+      "publishedAt": "2026-12-03T17:07:25.000Z",
+      "coverage": [
+        {
+          "source": "Wall Street Journal",
+          "link": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_worldnews"
+        },
+        {
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "South China Morning Post",
+          "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows"
+        },
+        {
+          "source": "NPR",
+          "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        }
+      ]
+    },
+    {
+      "title": "Houthi missile strikes central Riyadh for first time in war",
+      "summary": "Saudi Arabia said Houthi rebels targeted Riyadh with a missile, and falling debris injured four people when it struck an office tower in the city centre. It is the first reported strike to hit central Riyadh in the years-long war.",
+      "link": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+      "source": "France 24",
+      "publishedAt": "2026-12-03T22:39:23.000Z",
+      "coverage": [
+        {
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html"
+        }
+      ]
+    },
+    {
+      "title": "El Niño to persist into 2027, WMO says",
+      "summary": "The World Meteorological Organization said the supersized El Niño will persist into 2027, prolonging extreme weather risk. It warned the phenomenon could push 49 million more people into acute food insecurity by the end of 2027.",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-03T21:32:42.000Z",
+      "coverage": [
+        {
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Venezuelan opposition leader Edmundo González returns from exile",
+      "summary": "Former presidential candidate Edmundo González Urrutia returned home on Thursday after two years in exile, to a hero's welcome from supporters who see him as the rightful winner of the 2024 election. The election was claimed by Nicolás Maduro.",
+      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-04T04:22:31.000Z",
+      "coverage": [
+        {
+          "source": "France 24",
+          "link": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece"
+        },
+        {
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+        },
+        {
+          "source": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years"
+        }
+      ]
+    },
+    {
+      "title": "Carney concedes Canada will miss its emissions target",
+      "summary": "Prime Minister Mark Carney conceded on Thursday that Canada will miss its emissions target as he unveiled a climate plan built on investment and incentives rather than bans and regulations. Hours later, the House of Commons passed his bill to fast-track major projects.",
+      "link": "https://www.japantimes.co.jp/environment/2026/12/04/climate-change/carney-canada-emissions-target/",
+      "source": "Japan Times",
+      "publishedAt": "2026-12-04T01:31:00.000Z",
+      "coverage": [
+        {
+          "source": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3376788/carney-concedes-canada-will-miss-climate-targets-shifts-investment-led-plan"
+        },
+        {
+          "source": "Wall Street Journal",
+          "link": "https://www.wsj.com/world/americas/canadas-carney-reveals-climate-plan-focused-on-clean-energy-incentives-4853cfe3?mod=rss_worldnews"
+        }
+      ]
+    },
+    {
+      "title": "Norway's Labour Party says Nobel chair will not serve second term",
+      "summary": "Norway's Labour Party said Nobel Committee chair Jorgen Watne Frydnes would not serve a second term but gave no reason. Donald Trump, who says he deserves the prize, said the move shows it is 'politically controlled'.",
+      "link": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-04T01:18:00.000Z",
+      "coverage": [
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/trump-nobel-peace-chair/"
+        },
+        {
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+        },
+        {
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Drone strike hits humanitarian guesthouse in Sudan's Nyala",
+      "summary": "The top UN official in Sudan urged warring parties to protect aid workers after an apparent drone strike on a humanitarian guesthouse in Nyala on Wednesday night. UN Secretary-General António Guterres called for accountability for attacks on aid workers.",
+      "link": "https://allafrica.com/stories/202612040010.html",
+      "source": "AllAfrica",
+      "publishedAt": "2026-12-04T04:53:21.000Z",
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Russia summons UK and French envoys over alleged Burnham-Macron call",
+      "summary": "Moscow summoned the British and French ambassadors over a supposed phone call between Prime Minister Andy Burnham and Macron, which the UK and France dismissed as fake. The Kremlin says the transcript shows both countries want to drag out the war in Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-03T18:48:17.000Z",
+      "coverage": [
+        {
+          "source": "France 24",
+          "link": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "anthropic/claude-haiku-5.5",
+    "articles": 360,
+    "candidates": 40,
+    "generatedAt": "2026-12-04T05:17:51.057Z"
+  }
+}

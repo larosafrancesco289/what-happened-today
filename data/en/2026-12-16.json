@@ -1,180 +1,135 @@
 {
   "date": "2026-12-16",
-  "summary": "Russia and Ukraine are swapping prisoners of war in Belarus, with US envoys due to travel there on December 16. The exchange was brokered by the United States and the UAE. Figures differ: one count expects more than 3,000 prisoners to return home, while another says 1,002 from each side will be exchanged, and a third reports 1,000 freed.\n\nA Russian missile attack on Kyiv on Tuesday evening killed at least seven people and injured 10. On the sidelines of the G20 summit in Florida, Trump encouraged Volodymyr Zelenskyy to step aside if it would help end the war. Zelenskyy told Reuters he would be willing to step aside and forgo future elections if Russia agrees to stop its war.\n\nThe G20 summit in Miami ended with Trump defending his relationship with Putin, as tensions over Russia's war in Ukraine hung over the gathering. Trump said he was open to AI guardrails if Xi Jinping agreed too, and the two leaders were scheduled to meet at a dinner. Xi announced that China will set up a joint research centre on emerging technology governance and invited G20 members to join.",
+  "summary": "Russia and Ukraine exchanged more than 2,000 prisoners of war in Belarus between Tuesday and Wednesday, or thousands by another count, the largest exchange of its kind since Russia's war began. US envoys Witkoff and Kushner attended the swap, which comes as they seek results in peace talks after criticism that they have been too soft on Russia. Both sides have agreed to three 48-hour ceasefires this month and in January.\n\nThe death toll from an explosion at a coal mine in Asansol, West Bengal, rose to 18 on Wednesday, with 50 miners trapped underground. A senior official said workers had raised concerns about toxic gas levels before the blast, and dangerous gases have slowed rescue efforts. Remains of 10 miners have been located, and seven severely decomposed bodies were recovered earlier.\n\nA federal agent has been charged with murder in the killing of Alex Pretti, the first federal agent to face criminal charges over his death. Pretti was killed in January during the Trump administration's immigration crackdown in Minnesota, and accounts identify the agent as either Border Patrol or ICE. Pretti's killing prompted a nationwide outcry, and he was one of several people killed by immigration and border patrol agents during the Operation Metro Surge.",
   "headlines": [
     {
-      "title": "Russia and Ukraine swap prisoners of war in Belarus",
-      "summary": "Russia and Ukraine are swapping prisoners of war in Belarus, brokered by the United States. Figures differ: one count expects more than 3,000 prisoners to return home, while another says 1,002 from each side will be exchanged.",
-      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "title": "Russia and Ukraine complete large prisoner swap in Belarus",
+      "summary": "More than 2,000 prisoners of war were exchanged in Belarus between Tuesday and Wednesday, or thousands by another count. US envoys Witkoff and Kushner attended, and both sides have agreed to three 48-hour ceasefires this month and in January.",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
       "source": "New York Times",
-      "publishedAt": "2026-12-15T21:50:06.000Z",
+      "publishedAt": "2026-12-16T15:05:34.000Z",
       "coverage": [
         {
-          "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece"
+          "source": "Wall Street Journal",
+          "link": "https://www.wsj.com/world/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226?mod=rss_worldnews"
+        },
+        {
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss"
-        },
-        {
-          "source": "BBC",
-          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus"
-        },
-        {
-          "source": "France 24",
-          "link": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
-        },
-        {
-          "source": "ABC Australia",
-          "link": "https://www.abc.net.au/news/2026-12-16/planes-clip-tails-new-york-jfk-airport-on-ground/107504658"
-        },
-        {
-          "source": "Deutsche Welle",
-          "link": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ]
-    },
-    {
-      "title": "Russian missile attack kills seven in Kyiv",
-      "summary": "Russian missiles struck Kyiv on Tuesday evening, killing at least seven people and injuring 10. Zelenskyy told Reuters he would be willing to step aside and forgo future elections if Russia agrees to stop its war.",
-      "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-      "source": "France 24",
-      "publishedAt": "2026-12-15T23:02:39.000Z",
-      "coverage": [
-        {
-          "source": "ABC Australia",
-          "link": "https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300"
-        },
-        {
-          "source": "Deutsche Welle",
-          "link": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ]
-    },
-    {
-      "title": "G20 summit in Florida ends as Trump and Xi meet on AI",
-      "summary": "The G20 summit in Miami ended with Trump defending his Putin relationship, amid tensions over Russia's war in Ukraine. Trump said he was open to AI guardrails if Xi Jinping agreed, and Xi announced a joint research centre on emerging technology governance.",
-      "link": "https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda?mod=rss_worldnews",
-      "source": "Wall Street Journal",
-      "publishedAt": "2026-12-15T23:20:00.000Z",
-      "coverage": [
-        {
-          "source": "New York Times",
-          "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
-        },
-        {
-          "source": "ABC Australia",
-          "link": "https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860"
-        },
-        {
-          "source": "South China Morning Post",
-          "link": "https://www.scmp.com/news/china/diplomacy/article/3378231/xi-jinping-offers-work-other-g20-countries-improve-global-ai-safeguards"
-        },
-        {
-          "source": "NPR",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
-        },
-        {
-          "source": "BBC",
-          "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss"
         },
         {
           "source": "Japan Times",
-          "link": "https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/"
+          "link": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/"
         }
       ]
     },
     {
-      "title": "Mine blast in West Bengal leaves five dead and dozens trapped",
-      "summary": "A blast inside a coal mine in Kulti, near Asansol in India's West Bengal state, trapped miners on Sunday evening. Five people have died, and figures for the trapped vary: almost 57 are feared trapped, or more than 50 by another count.",
-      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-15T22:04:31.000Z",
+      "title": "Asansol coal mine blast death toll rises to 18",
+      "summary": "The death toll from an explosion at a coal mine in West Bengal's Asansol rose to 18 on Wednesday, with 50 miners trapped. A senior official said workers had raised concerns about toxic gas levels before the blast, and dangerous gases have slowed rescue efforts.",
+      "link": "https://www.france24.com/en/video/20261216-death-toll-in-india-coal-mine-blast-rises-to-18-as-hopes-of-survivors-fade",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T14:11:05.000Z",
       "coverage": [
+        {
+          "source": "Deutsche Welle",
+          "link": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "source": "Wall Street Journal",
+          "link": "https://www.wsj.com/world/asia/dangerous-gases-impede-scramble-to-save-trapped-indian-miners-be4b01cb?mod=rss_worldnews"
+        }
+      ]
+    },
+    {
+      "title": "Federal agent charged with murder in Alex Pretti killing",
+      "summary": "A federal agent has been charged with murder in the killing of Alex Pretti, the first federal agent to face criminal charges over his death. Pretti was killed in January during the Trump administration's immigration crackdown in Minnesota, and accounts identify the agent as either Border Patrol or ICE.",
+      "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "source": "NPR",
+      "publishedAt": "2026-12-16T12:21:39.000Z",
+      "coverage": [
+        {
+          "source": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-xml-mrss"
+        },
         {
           "source": "BBC",
-          "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NPR",
-          "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast"
-        },
-        {
-          "source": "New York Times",
-          "link": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html"
+          "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "ICE officer charged with second-degree murder in Alex Pretti shooting",
-      "summary": "A Minnesota prosecutor charged federal immigration officer Jesus Ochoa, 44, with second-degree murder on Tuesday over the January shooting of Alex Pretti. Prosecutors allege Ochoa shot the intensive care nurse eight times in five seconds while he was restrained by at least two other officers.",
-      "link": "https://www.abc.net.au/news/2026-12-16/ice-officer-charged-with-murder-in-the-death-of-alex-pretti/107504848",
-      "source": "ABC Australia",
-      "publishedAt": "2026-12-15T22:12:55.000Z",
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss"
-        },
-        {
-          "source": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown"
-        }
-      ]
-    },
-    {
-      "title": "Venezuela pardons more than 1,000 people, including political prisoners",
-      "summary": "Interim President Delcy Rodriguez pardoned about 1,200 people on Monday, or more than 1,000 by another count, in what she called the largest amnesty in the country's history. Rights advocates warn that the state's repressive system remains intact.",
-      "link": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+      "title": "Israeli prime minister vows crackdown on anti-Arab violence",
+      "summary": "Prime Minister Gadi Eisenkot blamed Tuesday's Jerusalem violence on 'poisonous incitement' and vowed a crackdown on 'racist' violence against Arabs. Far-right supporters of Benjamin Netanyahu joined protests chanting 'Death to the Arabs!', and a bus driver needed medical care after an attack.",
+      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
       "source": "New York Times",
-      "publishedAt": "2026-12-15T16:20:26.000Z",
+      "publishedAt": "2026-12-16T14:04:56.000Z",
       "coverage": [
-        {
-          "source": "BBC",
-          "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
-        },
         {
           "source": "France 24",
-          "link": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
-        }
-      ]
-    },
-    {
-      "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
-      "summary": "President Abelardo de la Espriella, who promised to sever ties during his campaign, said his country would not host authoritarian governments. Cuba's government accused Bogota of 'clear subordination' to US President Donald Trump.",
-      "link": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-xml-mrss",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-15T10:16:00.000Z",
-      "coverage": [
+          "link": "https://www.france24.com/en/middle-east/20261216-israel-s-eisenkot-vows-crackdown-on-racist-violence-after-anti-arab-riots"
+        },
         {
-          "source": "Wall Street Journal",
-          "link": "https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews"
+          "source": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-s-eisenkot-vows-crackdown-after-attacks-on-arab-motorists/a-80236407?maca=en-rss-en-all-1573-xml-mrss"
         }
       ]
     },
     {
-      "title": "EU member states approve Tesla's assisted driving system",
-      "summary": "A qualified majority of EU member states voted to approve Tesla's self-driving software, which Tesla renamed 'Assisted Driving' from 'Full Self-Driving'. The approval clears the way for the software to roll out across the bloc, and it requires drivers to pay attention.",
-      "link": "https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval",
+      "title": "Trump says Zelensky does not want a deal",
+      "summary": "At the G20 summit, Trump said Putin wants a deal but Zelensky does not, and French President Emmanuel Macron responded that 'if there is a country that wants peace, it is Ukraine.' The final declaration did not mention Ukraine, drawing the displeasure of many European leaders.",
+      "link": "https://www.france24.com/en/video/20261216-trump-says-he-believes-zelensky-doesn-t-want-deal-as-ukraine-war-overshadows-g20",
       "source": "France 24",
-      "publishedAt": "2026-12-15T22:18:38.000Z",
+      "publishedAt": "2026-12-16T14:07:09.000Z",
       "coverage": [
         {
-          "source": "Wall Street Journal",
-          "link": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0?mod=rss_worldnews"
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Militant attack in Balochistan kills 10 civilians, army says",
+      "summary": "Militants attacked in Balochistan province, killing 10 civilians, the Pakistani army said. Pakistan accused arch-rival India of orchestrating the attack and called the militants 'Indian-sponsored terrorists'.",
+      "link": "https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552",
+      "source": "ABC Australia",
+      "publishedAt": "2026-12-16T14:46:23.000Z",
+      "coverage": [
+        {
+          "source": "Deutsche Welle",
+          "link": "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ]
+    },
+    {
+      "title": "Modi in Brussels to sign EU-India free trade agreement",
+      "summary": "Modi is in Brussels to sign a free trade agreement with the EU, reached last January, and the EU accounted for 120 billion euros of India's goods trade in 2024. India and the US also struck an interim trade deal after months of tariff tensions.",
+      "link": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-16T14:27:00.000Z",
+      "coverage": [
+        {
+          "source": "France 24",
+          "link": "https://www.france24.com/en/video/20261216-india-s-modi-set-to-sign-massive-eu-trade-deal"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss"
         }
       ]
     }
   ],
   "metadata": {
     "model": "anthropic/claude-haiku-5.5",
-    "articles": 352,
+    "articles": 364,
     "candidates": 40,
-    "generatedAt": "2026-12-16T00:27:57.362Z"
+    "generatedAt": "2026-12-16T15:27:01.731Z"
   }
 }

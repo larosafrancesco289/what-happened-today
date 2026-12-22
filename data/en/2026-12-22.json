@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-22",
+  "summary": "US Congress has approved restrictions on exports of AI chips intended to keep China from acquiring chips vital to its artificial intelligence industry. Beijing's Commerce Ministry warned it would take countermeasures if the US presses ahead and called the measures \"egregious.\" The European Commission and leaders in the EU and the Netherlands also criticised the decision.\n\nA drone strike on a vehicle in Iraq's Dhi Qar governorate killed three Iranians and an Iraqi, and Tehran accuses the United States. Iraq's prime minister, Ali al-Zaidi, ordered an investigation and condemned the attack as a violation of the country's sovereignty. Iran's top security official vowed revenge, and Axios reported that the United States carried out the strike. On Tuesday, Kuwait said it was targeted by a missile and drone attack, as Iran's Revolutionary Guards claimed a strike on a US Patriot missile defence system at a base in Kuwait.\n\nUN-backed food security experts warned that famine could strike parts of South Sudan by the end of March. The Famine Review Committee expects it in three largely opposition-held counties of Jonglei State. UN agencies called on Monday for an immediate increase in funding and unhindered humanitarian access, citing renewed fighting, access restrictions and funding cuts.",
+  "headlines": [
+    {
+      "title": "US Congress passes restrictions on AI chip exports to China",
+      "summary": "Congress has approved restrictions on exports of AI chips intended to keep China from acquiring chips vital to its artificial intelligence industry. Beijing's Commerce Ministry warned it would take countermeasures if the US presses ahead, and called the measures \"egregious.\"",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-22T11:42:30.000Z",
+      "coverage": [
+        {
+          "source": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "source": "Wall Street Journal",
+          "link": "https://www.wsj.com/tech/congress-cracks-down-on-u-s-ai-chips-to-china-what-you-need-to-know-7a1f6790?mod=rss_worldnews"
+        }
+      ]
+    },
+    {
+      "title": "Iran vows revenge after drone strike kills Iranians in Iraq",
+      "summary": "A drone strike on a vehicle in Iraq's Dhi Qar governorate killed three Iranians and an Iraqi. Iraq's prime minister, Ali al-Zaidi, ordered an investigation, and Iran's top security official vowed revenge; Axios reported that the United States carried out the strike.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-22T10:54:11.000Z",
+      "coverage": [
+        {
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "source": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran"
+        }
+      ]
+    },
+    {
+      "title": "Kuwait says it was targeted by missile and drone attack",
+      "summary": "Kuwait said on Tuesday it was targeted by missile and drone threats, as Iran's Revolutionary Guards claimed a strike on a US Patriot missile defence system at a base in Kuwait. Kuwait condemned the Iranian attacks.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-22T08:14:20.000Z",
+      "coverage": [
+        {
+          "source": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
+        }
+      ]
+    },
+    {
+      "title": "Famine projected in three South Sudan areas by March",
+      "summary": "UN agencies warned that famine is projected to take hold in three areas of Jonglei State by the end of March 2027. They called for an immediate increase in funding and unhindered humanitarian access, citing renewed fighting, access restrictions and funding cuts.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-22T07:43:20.000Z",
+      "coverage": [
+        {
+          "source": "AllAfrica",
+          "link": "https://allafrica.com/stories/202612220007.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "link": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria shuts border crossings with Niger",
+      "summary": "Nigeria has closed its border crossings after an influx of Arab migrants expelled from Niger, and is in talks with Chad over the possible relocation of nearly 13,000 of them. The minister cited security intelligence that criminal and terrorist elements in the Lake Chad area were attempting to exploit the movement.",
+      "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-22T11:40:09.000Z",
+      "coverage": [
+        {
+          "source": "AllAfrica",
+          "link": "https://allafrica.com/stories/202612220117.html"
+        }
+      ]
+    },
+    {
+      "title": "Australia says offshore cybercriminals are behind recent hacks",
+      "summary": "Australian intelligence officials said on Tuesday that offshore criminals, not state actors, are behind a wave of cyberattacks on businesses and organisations. Prime Minister Anthony Albanese convened a meeting with state and territory leaders after the briefing.",
+      "link": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-22T04:51:00.000Z",
+      "coverage": [
+        {
+          "source": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine strikes Crimean bridge, halting rail traffic",
+      "summary": "Ukraine says strikes on the Crimean bridge halted rail traffic across the structure, which connects Russia to occupied Crimea. Services have been suspended while officials inspect the bridge for damage.",
+      "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "source": "New York Times",
+      "publishedAt": "2026-12-21T10:14:39.000Z",
+      "coverage": [
+        {
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Philip Young sentenced to life for drugging and raping wife",
+      "summary": "A judge sentenced Philip Young to life in prison and ruled he must serve at least 24 years. He had drugged his wife, Joanne Young, to render her unconscious and invited other men to rape or sexually assault her.",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+      "source": "New York Times",
+      "publishedAt": "2026-12-22T11:25:32.000Z",
+      "coverage": [
+        {
+          "source": "France 24",
+          "link": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife"
+        },
+        {
+          "source": "Wall Street Journal",
+          "link": "https://www.wsj.com/world/europe/u-k-man-sentenced-to-life-for-drugging-his-wife-and-inviting-men-to-rape-her-de1b1ee3?mod=rss_worldnews"
+        },
+        {
+          "source": "Deutsche Welle",
+          "link": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "anthropic/claude-haiku-5.5",
+    "articles": 349,
+    "candidates": 40,
+    "generatedAt": "2026-12-22T11:43:22.722Z"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "date": "2027-01-01",
+  "summary": "La tempête Eric a traversé la France vendredi 1er janvier. Enedis comptait 52 000 foyers privés d'électricité, et les Landes et la Gironde étaient en vigilance rouge pluie-inondation à partir de 18 heures. À Ouessant, des rafales de plus de 139 km/h ont été relevées, et la SNCF a interrompu la circulation des trains dans plusieurs régions.\n\nÀ Crans-Montana, en Suisse, une cérémonie officielle a rendu hommage vendredi aux 41 personnes mortes dans l'incendie du bar Le Constellation, un an après le drame. Elle s'est tenue à Grône, près de la station, et le président suisse a déclaré aux proches : « Vous avez droit à la vérité, vous avez droit à la justice ».\n\nÀ Gaza, quinze personnes, dont deux enfants de 4 et 15 ans, ont été tuées dans des frappes et des tirs israéliens. L'armée israélienne dit avoir mené « deux frappes contre des terroristes ». En Ukraine, l'armée accuse la Russie d'avoir tué six civils malgré la trêve du Nouvel An, et recense plus de 4 600 attaques de drones depuis le début du cessez-le-feu.",
+  "headlines": [
+    {
+      "title": "La tempête Eric frappe la France et perturbe les transports",
+      "summary": "La tempête Eric a balayé la France vendredi 1er janvier, avec 52 000 foyers privés d'électricité selon Enedis. Les Landes et la Gironde sont en vigilance rouge pluie-inondation, et la SNCF a interrompu la circulation des trains dans plusieurs régions.",
+      "link": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "publishedAt": "2027-01-01T12:12:03.000Z",
+      "coverage": [
+        {
+          "source": "Le Figaro",
+          "link": "https://www.lefigaro.fr/societes/tempete-eric-52-000-foyers-prives-d-electricite-en-france-selon-enedis-20270101"
+        },
+        {
+          "source": "Libération",
+          "link": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/"
+        },
+        {
+          "source": "Le Monde",
+          "link": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html"
+        },
+        {
+          "source": "France 24",
+          "link": "https://www.france24.com/fr/france/20270101-la-temp%C3%AAte-%C3%A9ric-d%C3%A9ferle-sur-la-france-appels-%C3%A0-la-vigilance-pour-le-jour-de-l-an"
+        }
+      ]
+    },
+    {
+      "title": "Un an après l'incendie, hommages officiels aux victimes de Crans-Montana",
+      "summary": "La cérémonie officielle, tenue vendredi à Grône, près de Crans-Montana, a rendu hommage aux 41 personnes tuées dans l'incendie du bar Le Constellation. Le président suisse a déclaré aux proches : « Vous avez droit à la vérité, vous avez droit à la justice ».",
+      "link": "https://www.liberation.fr/international/europe/hommage-aux-victimes-de-lincendie-de-crans-montana-un-an-apres-le-drame-trouver-la-force-de-continuer-a-avancer-20270101_AHGTIFRLYZGGXEIUBDUAPVNZXU/",
+      "source": "Libération",
+      "publishedAt": "2027-01-01T11:30:18.000Z",
+      "coverage": [
+        {
+          "source": "franceinfo",
+          "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "source": "France 24",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-hommages-officiels-en-suisse-un-an-apr%C3%A8s-l-incendie-de-crans-montana"
+        },
+        {
+          "source": "Le Monde",
+          "link": "https://www.lemonde.fr/international/article/2027/01/01/a-crans-montana-un-an-apres-le-drame-les-proches-des-victimes-se-sont-recueillis-durant-la-nuit-avant-une-ceremonie-officielle-vendredi_6827281_3210.html"
+        },
+        {
+          "source": "Le Figaro",
+          "link": "https://www.lefigaro.fr/fig-data/un-an-apres-les-premieres-minutes-de-l-incendie-de-crans-montana-reconstituees-en-3d-20261231/"
+        }
+      ]
+    },
+    {
+      "title": "Quinze personnes tuées à Gaza dans des frappes et tirs israéliens",
+      "summary": "Quinze personnes, dont deux enfants de 4 et 15 ans, ont été tuées à Gaza lors de bombardements et de tirs israéliens. L'armée israélienne dit avoir mené « deux frappes contre des terroristes », et plus de 1 800 Gazaouis ont été tués depuis la trêve d'octobre 2025.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens",
+      "source": "France 24",
+      "publishedAt": "2027-01-01T12:47:04.000Z",
+      "coverage": [
+        {
+          "source": "Libération",
+          "link": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/"
+        },
+        {
+          "source": "Le Monde",
+          "link": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html"
+        }
+      ]
+    },
+    {
+      "title": "Kiev accuse Moscou d'avoir violé la trêve du Nouvel An",
+      "summary": "L'armée ukrainienne affirme que six civils ont été tués par des frappes russes malgré le cessez-le-feu de 48 heures du Nouvel An. Selon l'état-major ukrainien, plus de 4 600 attaques de drones et près de 1 000 bombardements russes ont été recensés depuis le début de la trêve.",
+      "link": "https://www.rtbf.be/article/guerre-en-ukraine-kiev-accuse-moscou-d-avoir-rompu-la-treve-du-nouvel-an-six-civils-tues-affirme-l-armee-11836339",
+      "source": "RTBF",
+      "publishedAt": "2027-01-01T08:54:00.000Z",
+      "coverage": [
+        {
+          "source": "Libération",
+          "link": "https://www.liberation.fr/international/europe/six-civils-ukrainiens-tues-par-des-frappes-russes-malgre-la-treve-du-nouvel-an-20270101_W3Y56554PRC4PNXUOOIH4KHMQI/"
+        },
+        {
+          "source": "L’Express",
+          "link": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-accuse-la-russie-davoir-tue-six-civils-en-violation-du-cessez-le-feu-IDYIKNBM4FCURH7WUM5ELMK6AA/"
+        },
+        {
+          "source": "Le Monde",
+          "link": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html"
+        },
+        {
+          "source": "France 24",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-fragile-tr%C3%AAve-de-nouvel-an-entre-l-ukraine-et-la-russie"
+        }
+      ]
+    },
+    {
+      "title": "Après l'attaque sur La Havane, Trump mise sur le départ des Castro",
+      "summary": "Donald Trump affirme que la famille Castro doit quitter l'île et que des « discussions extrêmement bonnes » ont lieu avec des dirigeants cubains, ce que dément le gouvernement. Dans un message publié jeudi, Raúl Castro affirme que Cuba peut « surmonter tous les obstacles ».",
+      "link": "https://www.liberation.fr/international/amerique/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-son-premier-message-depuis-la-frappe-americaine-20270101_ULX5WL6KTNDUXGY3DGSGUOHDDQ/",
+      "source": "Libération",
+      "publishedAt": "2027-01-01T10:36:09.000Z",
+      "coverage": [
+        {
+          "source": "franceinfo",
+          "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "source": "France 24",
+          "link": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine"
+        },
+        {
+          "source": "20 Minutes",
+          "link": "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149"
+        },
+        {
+          "source": "Radio-Canada",
+          "link": "https://ici.radio-canada.ca/article/info/2310744/attaque-contre-iran-trump-dit-rien-imminent"
+        }
+      ]
+    },
+    {
+      "title": "Les États-Unis interdisent la vente de voitures chinoises jusqu'en 2042",
+      "summary": "Donald Trump a signé une loi interdisant l'importation, la fabrication et la vente de voitures chinoises aux États-Unis, jusqu'en 2042. Pékin a promis vendredi une « riposte », sans en préciser la nature.",
+      "link": "https://www.lexpress.fr/monde/les-etats-unis-interdisent-la-vente-de-voitures-chinoises-jusquen-2042-au-moins-pekin-promet-de-4L7BAXMEINBKHFADJ7AZGMY2KU/",
+      "source": "L’Express",
+      "publishedAt": "2027-01-01T11:28:59.000Z",
+      "coverage": [
+        {
+          "source": "Libération",
+          "link": "https://www.liberation.fr/international/amerique/etats-unis-donald-trump-fait-interdire-la-vente-de-voitures-chinoises-pendant-quinze-ans-20261231_2RX3RO5K3VDIRCWU5UGR5DRDWY/"
+        },
+        {
+          "source": "France 24",
+          "link": "https://www.france24.com/fr/%C3%A9co-tech/20270101-la-chine-menace-de-repr%C3%A9sailles-apr%C3%A8s-l-interdiction-de-la-vente-de-ses-voitures-aux-%C3%A9tats-unis"
+        },
+        {
+          "source": "20 Minutes",
+          "link": "https://www.20minutes.fr/monde/etats-unis/4272969-20261231-etats-unis-trump-signe-loi-interdisant-vente-voitures-chinoises-pendant-15-ans?at_medium=display&at_campaign=149"
+        }
+      ]
+    },
+    {
+      "title": "Avalanche au Cachemire indien : des dizaines de morts et de disparus",
+      "summary": "Le bilan varie selon les sources, entre 28 morts, 31 morts et 26 disparus, et au moins 60 personnes. La région connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d'un demi-siècle, et certains villages sont coupés du monde.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-cachemire-indien-au-moins-60-personnes-auraient-p%C3%A9ri-dans-une-avalanche",
+      "source": "France 24",
+      "publishedAt": "2027-01-01T11:30:34.000Z",
+      "coverage": [
+        {
+          "source": "Radio-Canada",
+          "link": "https://ici.radio-canada.ca/article/info/2310564/cachemire-inde-avalanche-tempete"
+        },
+        {
+          "source": "Libération",
+          "link": "https://www.liberation.fr/international/asie-pacifique/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-20270101_EW6MMK7HIBBI5LCFL77ERY57AA/"
+        },
+        {
+          "source": "20 Minutes",
+          "link": "https://www.20minutes.fr/monde/4272900-20261231-inde-moins-28-morts-soixantaine-disparus-apres-avalanche-enseveli-village-entier-cachemire?at_medium=display&at_campaign=149"
+        }
+      ]
+    },
+    {
+      "title": "Le Royaume-Uni interdit le tabac à vie aux personnes nées après 2009",
+      "summary": "La loi britannique interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 est entrée en vigueur. Même après leurs 18 ans, ces jeunes adultes ne pourront jamais se procurer légalement du tabac.",
+      "link": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
+      "source": "Le Monde",
+      "publishedAt": "2027-01-01T12:26:01.000Z",
+      "coverage": [
+        {
+          "source": "RFI",
+          "link": "https://www.rfi.fr/fr/europe/20270101-royaume-uni-le-gouvernement-interdit-la-vente-de-tabac-aux-personnes-n%C3%A9es-apr%C3%A8s-2009-une-mesure-in%C3%A9dite"
+        },
+        {
+          "source": "L’Express",
+          "link": "https://www.lexpress.fr/monde/europe/tabac-le-royaume-uni-interdit-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-TFBZ27WNIBBVXB2ZJDQM3E2XUU/"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "anthropic/claude-haiku-5.5",
+    "articles": 228,
+    "candidates": 40,
+    "generatedAt": "2027-01-01T12:54:14.404Z"
+  }
+}
